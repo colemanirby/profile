@@ -1,0 +1,47 @@
+# ---- secrets: tokens, keys, credentials -----------------------------------------------------------------------
+# ingest/.env holds FANGORN_TOKEN, STEAM_API_KEY and GITHUB_TOKEN. Only the placeholder file is committed.
+.env
+.env.*
+*.env
+!.env.example
+# wrangler's local secrets, and its local state
+.dev.vars
+.dev.vars.*
+.wrangler/
+# a Fangorn CLI checkout's local state (`fangorn repo init` writes ./.fangorn; the wallet key itself is in ~/.fangorn)
+.fangorn/
+# key and credential files, wherever they land
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*.json
+service-account*.json
+*secret*.json
+# Claude Code's local settings (permissions, paths)
+.claude/settings.local.json
+
+# ---- personal data that isn't meant to be public in git --------------------------------------------------------
+# Originals: photos still carry their EXIF and GPS location, and the full-size thesis PDF. What gets published is the
+# stripped, resized copy that lib/files.js writes to ingest/state/files/.
+ingest/files/
+# A LinkedIn data archive, wherever it lands: messages, phone numbers, email addresses, connections, receipts.
+linkedin-export/
+**/Basic_LinkedInDataExport*
+**/Complete_LinkedInDataExport*
+*LinkedInDataExport*.zip
+# Ingest state: what's been published (hashes), dry-run previews, stripped files, and the MTGJSON cache (~50 MB)
+ingest/state/
+
+# ---- build output and dependencies ------------------------------------------------------------------------------
+node_modules/
+dist/
+
+# ---- editor and OS clutter --------------------------------------------------------------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.log
+npm-debug.log*

@@ -1,0 +1,6 @@
+[
+  { "id": "magic-the-gathering", "title": "Magic: The Gathering", "blurb": "I'm brand new to MTG! A friend of mine has been pestering me to give it a try and I finally caved. I started with the Gisa and Geralf precon since I always enjoy a good necromancer in any fantasy RPG game I play. I'm still figuring out the rules and how the deck is meant to be played!", "repo": "mtg-decks", "type": "deck" },
+  { "id": "guitar", "title": "Guitar", "blurb": "I've been playing the guitar for over 20 years and my prized posession is my Reverend Club King RT. I've had it for over thirteen years and I don't think I'll ever get a new guitar while this one still strums. I'm not formally trained in music theory and I don't really learn other people's music. What I enjoy most is plucking around and creating music of my own!", "repo": "guitars", "type": "guitar" },
+  { "id": "code", "title": "Code", "blurb": "I'm working on making blockchains useful outside of traditional DeFi experiences.", "repo": "github-profile", "type": "repo" },
+  { "id": "work", "title": "Work", "blurb": "I work full time on Fangorn.", "repo": "work-history", "type": "position" }
+]

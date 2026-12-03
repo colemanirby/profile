@@ -1,0 +1,22 @@
+{
+  "name": "personal-ingest",
+  "private": true,
+  "type": "module",
+  "description": "Publish each data source into its own Fangorn repo: me, mtg-decks, github-profile, work-history, guitars (steam-games on hold)",
+  "scripts": {
+    "profile": "node --env-file-if-exists=.env profile.js",
+    "mtg": "node --env-file-if-exists=.env mtg.js",
+    "github": "node --env-file-if-exists=.env github.js",
+    "work": "node --env-file-if-exists=.env work.js",
+    "guitars": "node --env-file-if-exists=.env guitars.js",
+    "steam": "node --env-file-if-exists=.env steam.js",
+    "test": "node --test test/*.test.js",
+    "papers": "node --env-file-if-exists=.env papers.js"
+  },
+  "dependencies": {
+    "@fangorn-network/logbook": "file:../../logbook"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

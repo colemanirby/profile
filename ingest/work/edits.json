@@ -1,0 +1,143 @@
+{
+  "fixEducation": [
+    {
+      "match": {
+        "Degree Name": "Engineer’s Degree",
+        "Start Date": "2011"
+      },
+      "set": {
+        "School Name": "University of Mississippi",
+        "Degree Name": "Bachelor of Science (B.S.), Electrical Engineering"
+      }
+    }
+  ],
+  "addEducation": [
+    {
+      "School Name": "University of Mississippi",
+      "Degree Name": "Master of Science (M.S.), Physics",
+      "Start Date": "2022",
+      "End Date": "2025",
+      "Notes": "Thesis: Measuring the Dynamic Exponent Across the Excitation Spectrum of the Fredkin Spin Chain"
+    }
+  ],
+  "hideSkills": [
+    "Windows 7",
+    "Windows 10",
+    "Microsoft Word",
+    "Microsoft Office",
+    "VBScript",
+    "Batch Programming",
+    "HP UFT",
+    "HP Application Lifecycle Management",
+    "JSP",
+    "JSTL",
+    "Servlets",
+    "Spring Tool Suite",
+    "Eclipse",
+    "Python",
+    "HTML",
+    "Selenium Testing",
+    "Selenium WebDriver",
+    "RESTful WebServices",
+    "Front-end Coding"
+  ],
+  "skillCategories": {
+    "Languages": [
+      "Rust (Programming Language)",
+      "TypeScript",
+      "JavaScript",
+      "Python (Programming Language)",
+      "Solidity",
+      "Ink!",
+      "Java",
+      "C (Programming Language)",
+      "C++",
+      "C#",
+      "R (Programming Language)",
+      "SQL",
+      "GDScript",
+      "Shell Scripting",
+      "Matlab",
+      "Assembly Language"
+    ],
+    "Blockchain and cryptography": [
+      "Blockchain",
+      "Polkadot",
+      "Substrate",
+      "Cryptography"
+    ],
+    "AI and data": [
+      "Agentic AI Development",
+      "LangChain",
+      "Ollama",
+      "Data Science",
+      "Data Analysis",
+      "Pandas (Software)"
+    ],
+    "Web": [
+      "Node.js",
+      "Next.js",
+      "REST APIs",
+      "Front-End Development",
+      "Back-End Web Development",
+      "HTML5",
+      "Cascading Style Sheets (CSS)",
+      "Spring Boot",
+      "Spring Framework",
+      "Spring MVC",
+      "Hibernate ORM",
+      "Web Engineering"
+    ],
+    "Cloud, systems and databases": [
+      "Amazon Web Services (AWS)",
+      "Google Cloud Platform (GCP)",
+      "Vercel",
+      "Cloud Computing",
+      "Linux",
+      "Unix",
+      "Software Infrastructure",
+      "Oracle Database",
+      "Oracle SQL Developer"
+    ],
+    "Testing": [
+      "Test Automation",
+      "Behavior-Driven Development (BDD)",
+      "Selenium",
+      "Cucumber",
+      "JUnit",
+      "TestNG"
+    ],
+    "Engineering practice": [
+      "Software Engineering",
+      "Software Design",
+      "Git",
+      "Maven",
+      "Agile Methodologies",
+      "Scrum",
+      "Project Management",
+      "Engineering",
+      "Software Industry"
+    ],
+    "Hardware and signal processing": [
+      "Electrical Engineering",
+      "Digital Signal Processing",
+      "VHDL",
+      "Verilog",
+      "VLSI"
+    ],
+    "Tools": [
+      "IntelliJ IDEA",
+      "Visual Studio",
+      "LaTeX",
+      "Ratatui",
+      "Open Broadcaster Software (OBS)"
+    ],
+    "Teaching and communication": [
+      "Public Speaking",
+      "Public Relations",
+      "Higher Education",
+      "Student Success",
+      "Student Engagement"
+    ]
+  }
+}

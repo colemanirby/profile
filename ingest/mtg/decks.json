@@ -1,0 +1,10 @@
+[
+  {
+    "id": "gisa-and-geralf",
+    "title": "Gisa and Geralf",
+    "format": "commander",
+    "commander": ["Gisa and Geralf"],
+    "list": "gisa-and-geralf.txt",
+    "notes": "A precon deck based around using the graveyard."
+  }
+]

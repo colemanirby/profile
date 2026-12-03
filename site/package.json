@@ -1,0 +1,19 @@
+{
+  "name": "colemanirby-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "preview": "node build.js --preview && node serve.js",
+    "serve": "node serve.js",
+    "deploy": "node build.js && wrangler deploy",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {
+    "@fontsource/stix-two-math": "^5.3.0",
+    "@fontsource/stix-two-text": "^5.3.0"
+  },
+  "devDependencies": {
+    "wrangler": "^4.171.0"
+  }
+}

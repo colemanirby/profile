@@ -1,0 +1,14 @@
+// colemanirby.com: static assets on Cloudflare Workers. `npm run deploy` builds from the coleman app and deploys;
+// the first deploy attaches colemanirby.com and www.colemanirby.com as custom domains (their DNS must be on this
+// Cloudflare account, with no other A/AAAA/CNAME records on those names).
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "colemanirby",
+  "account_id": "ae2843ca00a34dc70ddb8ba0f130ca83", // my personal Cloudflare account, which owns colemanirby.com
+  "compatibility_date": "2026-11-01",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [
+    { "pattern": "colemanirby.com", "custom_domain": true },
+    { "pattern": "www.colemanirby.com", "custom_domain": true }
+  ]
+}
