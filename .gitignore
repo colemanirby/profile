@@ -45,3 +45,6 @@ Thumbs.db
 *.swp
 *.log
 npm-debug.log*
+PLAN.md
+STATUS.md
+
